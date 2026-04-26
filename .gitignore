@@ -1,0 +1,15 @@
+# Virtual envitoments
+venv/
+env/
+
+# Python files
+__pycache__/
+*.pyc
+
+# Local data
+data/
+
+# Enviroment variables
+.env
+
+# Personal VSC configuration
