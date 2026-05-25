@@ -8,8 +8,7 @@ __pycache__/
 
 # Local data
 data/
+no_notebook/
 
 # Enviroment variables
 .env
-
-# Personal VSC configuration
